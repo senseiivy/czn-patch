@@ -1,0 +1,47 @@
+# ---- machine-specific config (contains your personal paths) ----
+settings.json
+
+# ---- local machine-state notes (personal hashes / paths) ----
+PLAN.md
+
+# ---- copyrighted game assets & generated binaries: NEVER commit ----
+*.ssra
+*.ssrc
+*.flist
+*.zst
+*.szpb
+*.pack
+android/stock/
+android/recheck/
+pc/backup*/
+android/backup*/
+pc/patch-output/
+pc/solve-output/
+android/patch-output/
+android/solve-output/
+android/tomb-output/
+
+# ---- pull-back / verification temp dirs ----
+android/*-verify/
+android/state-check/
+android/quick-check-tmp/
+android/_shadowtmp/
+android/manual/
+pc/manual/
+
+# ---- generated metadata (hashes / paths) ----
+**/matched-zhs-full.json
+**/backup-info.json
+**/stock-info.json
+**/expected-hashes.json
+**/mode.json
+**/info.json
+
+# ---- third-party reference (from czn.zenshu.quest; not needed to run) ----
+reference/
+
+# ---- misc ----
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

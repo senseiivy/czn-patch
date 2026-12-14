@@ -1,0 +1,10 @@
+{
+  "platform": "android",
+  "binNames": ["bin_arm64_b01_0.ssrc", "bin_arm64l_b02_0.ssrc"],
+  "_binNamesNote": "Only bins referenced by the manifest are patched. bin_arm_b03_0.ssrc (32-bit ARMv7) may exist on the phone but is NOT in the current manifest (orphan chunk) -> build() cannot locate its pack entry, so it is excluded. arm64 devices use arm64/arm64l. MTP device match + path segments live in the root settings.json.",
+  "stockManifest": "stock/manifest.ssra",
+  "stockBinDir": "stock",
+  "shadowManifest": "stock/shadow-manifest.ssra",
+  "flist": "stock/apollo_reslist.flist",
+  "usesFlist": true
+}

@@ -1,0 +1,10 @@
+{
+  "platform": "pc",
+  "binNames": ["bin_x86_64_b00_0.ssrc"],
+  "stockManifest": "${pcGameProd}/gameres/manifest.ssra",
+  "stockBinDir": "${pcGameProd}/gameres/chunks",
+  "shadowManifest": "${pcGameProd}/gameres/shadow/manifest.ssra",
+  "flist": null,
+  "usesFlist": false,
+  "gameProd": "${pcGameProd}"
+}

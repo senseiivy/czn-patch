@@ -1,0 +1,11 @@
+{
+  "_comment": "Copy this file to settings.json and fill in YOUR machine-specific values. settings.json is gitignored. Paths may use forward slashes.",
+  "nodeExe": "C:/path/to/node.exe",
+  "pcGameProd": "D:/WeGameApps/rail_apps/czn(XXXXXXX)/bin/appdata/prod",
+  "androidMtpDeviceMatch": "a substring of your phone's MTP device name (as shown under This PC)",
+  "androidMtpFiles": ["Internal storage", "Android", "data", "com.tencent.czn", "files"],
+  "_nodeExe": "Node.js v18+ executable (used by the .ps1 scripts to run the .mjs generators).",
+  "_pcGameProd": "PC (WeGame) CZN install: the prod folder that contains gameres/ and manual/. Find it via the WeGame app id, e.g. rail_apps/czn(2002460).",
+  "_androidMtpDeviceMatch": "Your phone's decorative MTP name varies; pick a stable substring. If empty/unmatched, the toolkit falls back to the first portable device that has an Android folder.",
+  "_androidMtpFiles": "Path segments from the device root to the game's files/ dir. The first segment is your storage root name (locale-dependent, e.g. 'Internal storage' / '内部存储')."
+}
